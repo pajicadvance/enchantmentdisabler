@@ -4,6 +4,7 @@
   "minVersion": "0.8",
   "mixinextras": {"minVersion": "0.5.3"},
   "compatibilityLevel": "${java}",
+  "plugin": "com.moulberry.mixinconstraints.ConstraintsMixinPlugin",
   "injectors": {
     "defaultRequire": 1
   },
