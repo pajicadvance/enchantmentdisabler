@@ -10,6 +10,7 @@ authors = "${authors}"
 credits = "${contributors}"
 description = "${description}"
 logoFile = "icon.png"
+iconFile = "icon.png"
 displayURL = "${homepage_url}"
 issueTrackerURL = "${issues_url}"
 

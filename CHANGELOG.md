@@ -1,1 +1,1 @@
-- Added Penchant compatibility: enchantments disabled in the enchanting table are now hidden from the Penchant enchanting table and can no longer be unlocked through chiseled bookshelves.
+- Added Fabric 26.4 version.

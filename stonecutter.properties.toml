@@ -10,7 +10,7 @@ mod.license = "MIT"
 
 # links
 mod.sources_url = "https://github.com/pajicadvance/enchantmentdisabler"
-mod.homepage_url = "https://modrinth.com/mod/enchantment-disabler"
+mod.homepage_url = "https://pajic.xyz/projects/"
 mod.issues_url = "https://github.com/pajicadvance/enchantmentdisabler/issues"
 mod.discord_url = "https://discord.gg/5RkzS66zWb"
 
@@ -23,10 +23,10 @@ publish.env.cf.server = true
 publish.dry_run = false
 
 # loom
-loomx.loom_version = "1.17-SNAPSHOT"
+loomx.loom_version = "1.19-SNAPSHOT"
 
 # dependencies
-loader.fabric = "0.19.3"
+loader.fabric = "0.20.1"
 dep.fzzy_config.coords = "me.fzzyhmstrs:$id:$version"
 dep.fzzy_config.slug = "fzzy-config"
 dep.sodium.coords = "net.caffeinemc:$id-$loader:$version"
@@ -134,3 +134,20 @@ runtime.modmenu = "21.0.0-beta.1"
 mod.mc_compat = "[26.3, 26.4)"
 required.fzzy_config = "0.7.7+fix3+26.3+neoforge"
 optional.jei = "26.3-neoforge:31.0.0.5"
+
+
+["26.4"]
+mod.mc_releases = ["26.4"]
+dep.mixson.coords = "maven.modrinth:$id:$version"
+required.mixson = "2.2.1"
+dep.rrv.coords = "maven.modrinth:$id:$version"
+optional.rrv = "9.0.0+26.4-rc-1-fabric"
+dev.runtime_optionals = ["rrv"]
+
+[fabric."26.4"]
+mod.mc_compat = "~26.4"
+required.fabric-api = "0.169.0+26.4"
+required.fzzy_config = "0.7.7+26.4"
+optional.jei = "26.3-fabric:31.0.0.5"
+optional.penchant = "0.6.1+mc26.3"
+runtime.modmenu = "22.0.0-beta.1"

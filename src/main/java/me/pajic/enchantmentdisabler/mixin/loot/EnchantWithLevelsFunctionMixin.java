@@ -37,7 +37,8 @@ public class EnchantWithLevelsFunctionMixin {
 			method = "run",
 			at = @At(
 					value = "INVOKE",
-					target = "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;enchantItem(Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/item/ItemStack;ILnet/minecraft/core/RegistryAccess;Ljava/util/Optional;)Lnet/minecraft/world/item/ItemStack;"
+					//~ if >26.3 'RegistryAccess' -> 'HolderLookup$Provider'
+					target = "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;enchantItem(Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/item/ItemStack;ILnet/minecraft/core/HolderLookup$Provider;Ljava/util/Optional;)Lnet/minecraft/world/item/ItemStack;"
 			),
 			index = 2
 	)

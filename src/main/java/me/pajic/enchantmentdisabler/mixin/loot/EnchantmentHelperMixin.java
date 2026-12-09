@@ -19,7 +19,8 @@ public class EnchantmentHelperMixin {
 
 	@SuppressWarnings("OptionalUsedAsFieldOrParameterType")
 	@ModifyArg(
-			method = "enchantItem(Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/item/ItemStack;ILnet/minecraft/core/RegistryAccess;Ljava/util/Optional;)Lnet/minecraft/world/item/ItemStack;",
+			//~ if >26.3 'RegistryAccess' -> 'HolderLookup$Provider'
+			method = "enchantItem(Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/item/ItemStack;ILnet/minecraft/core/HolderLookup$Provider;Ljava/util/Optional;)Lnet/minecraft/world/item/ItemStack;",
 			at = @At(
 					value = "INVOKE",
 					target = "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;enchantItem(Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/item/ItemStack;ILjava/util/stream/Stream;)Lnet/minecraft/world/item/ItemStack;"
